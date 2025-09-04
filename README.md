@@ -1,0 +1,1 @@
+# A repo of all the things I learned while learning rust lang

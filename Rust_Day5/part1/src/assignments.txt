@@ -1,0 +1,3 @@
+- Serialize to YAMl
+- Change variables to uppercase/camelcase using macros
+- Create a github workflow serialize/deserializer that you can use to define/create CICD files in rust and serialize them to yaml 
